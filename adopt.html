@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adopt a Pet</title>
+  <link rel="stylesheet" href="Front.css">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<header id="header">
+  <div class="header-bg"></div>
+  <div class="header-content">
+    <div class="logo">
+      <img src="images/pet-owner.png" class="logo-img">
+      <span> ㅤPet adoption</span>
+    </div>
+     <!-- BOOTSTRAP NAVIGATION BAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+  <div class="container-fluid">
+
+
+    <!-- КНОПКА ГАМБУРГЕР -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+      aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- ССЫЛКИ МЕНЮ -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item">
+          <a class="nav-link active fw-semibold" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="adopt.html">Adopt</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="HowToAdopt.html">How to Adopt</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-semibold" href="stories.html">Stories</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="https://i.pinimg.com/1200x/c7/11/d2/c711d285c07a05f6cc425675fb53a2b5.jpg"  class="hero-bg">
+  <div class="hero-overlay-bg"></div>
+  <div class="hero-content">
+    <h1>
+      <span class="highlight">Adopt a Pet</span><br>
+      Find your new best friend today
+    </h1>
+  </div>
+</section>
+
+<section class="features">
+  <h2>Available Pets</h2>
+  <p class="features-subtitle">
+    Meet cats, dogs, and other animals waiting for a loving home ❤️
+  </p>
+
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="images/Cat Bella.jpg" alt="Cat Bella">
+      <span>Bella · 2 years old</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/dog energetic.jpg" alt="Dog Max">
+      <span>Max · 3 years old</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/Cat Luna.jpg" alt="Cat Luna">
+      <span>Luna · 1 year old</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/dog 2.jpg" alt="Dog Rocky">
+      <span>Rocky · 4 years old</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/rabbit.jpg" alt="Rabbit Daisy">
+      <span>Daisy · 6 months old</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/parrot.jpg" alt="Parrot Coco">
+      <span>Coco · 2 years old</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/dog Lily.jpg" alt="Dog Lily">
+      <span>Lily · 5 months old</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/Cat Margarita.jpg" alt="Cat Muffin">
+      <span>Muffin · 1.5 years old</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/Cat Ariel.jpg" alt="Cat Ariel">
+      <span>Ariel · 1 month old</span>
+    </div>
+
+    <div class="gallery-item">
+      <img src="images/dog dedces.jpg" alt="Cat Ariel">
+      <span>Dedsec · 5 years old</span>
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  <p>© 2025 Pet Adoption Project by Medina & Bekarys.| Adopt. Rescue. Love.</p>
+</footer>
+
+<script>
+  window.addEventListener("scroll", function() {
+    const header = document.querySelector("header");
+    if (window.scrollY > 50) {
+      header.classList.add("scrolled", "show");
+    } else {
+      header.classList.remove("scrolled", "show");
+    }
+  });
+</script>
+</body>
+</html>
